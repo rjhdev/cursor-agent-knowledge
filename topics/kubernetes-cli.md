@@ -1,6 +1,6 @@
 # Kubernetes CLI (kubectl)
 
-Reference for using Kubernetes from the command line: `kubectl`, kubeconfig, related tools, and task-to-command lookup. For concepts and architecture see [kubernetes.md](kubernetes.md).
+Reference for using Kubernetes from the command line: `kubectl`, kubeconfig, related tools, and task-to-command lookup. For concepts and architecture see [kubernetes.md](kubernetes.md). For a one-page quick reference see [kubernetes-cheatsheet.md](kubernetes-cheatsheet.md).
 
 Official docs: [kubectl reference](https://kubernetes.io/docs/reference/kubectl/) · [Quick reference](https://kubernetes.io/docs/reference/kubectl/quick-reference/) · Current docs target Kubernetes v1.36.
 

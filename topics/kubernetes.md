@@ -1,6 +1,6 @@
 # Kubernetes
 
-Reference for Kubernetes concepts, architecture, and core resources. Use this file for mental models and vocabulary; for day-to-day commands see [kubernetes-cli.md](kubernetes-cli.md).
+Reference for Kubernetes concepts, architecture, and core resources. Use this file for mental models and vocabulary; for day-to-day commands see [kubernetes-cli.md](kubernetes-cli.md) or the one-page [kubernetes-cheatsheet.md](kubernetes-cheatsheet.md).
 
 Official docs: [kubernetes.io/docs](https://kubernetes.io/docs/home/). Current stable docs target Kubernetes v1.36 (check with `kubectl version`).
 
